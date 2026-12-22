@@ -1,0 +1,104 @@
+# PathRecord — Free Offline GPS Tracker, Bike Computer & Navigator for Android
+
+**PathRecord** is a free GPS tracker, cycle computer and GPS navigator for Android. Record walks, runs and bike rides, see live speed, distance and altitude on a large dashboard, mark waypoints, follow GPX routes and find your way back with TracBack. It works fully offline: no ads, no account, no internet needed. Your data stays on your phone.
+
+It is made for people who need a simple handheld-GPS-style tool on an ordinary phone: walkers, cyclists, hikers, and people on rivers and at sea, such as fishermen in Bangladesh who cannot afford a dedicated GPS device.
+
+[⬇ Download the latest APK](../../releases/latest) · [Website](https://01312345069.github.io/pathrecord/) · [Changelog](CHANGELOG.md)
+
+Requires Android 10 or newer. Current version: **v3.7.2**.
+
+## Screenshots
+Real screens from a bike ride with v3.5.1 (Retro LCD theme). Coordinates and dates are removed for privacy.
+
+<table>
+<tr>
+<td align="center"><img src="docs/screenshots/record.png" width="240" alt="PathRecord Record screen: speed, distance, moving time and average speed in Retro LCD theme"><br>Record</td>
+<td align="center"><img src="docs/screenshots/track.png" width="240" alt="PathRecord Track page in Track-up mode with track line and waypoints"><br>Track (Track-up)</td>
+<td align="center"><img src="docs/screenshots/track-north-up.png" width="240" alt="PathRecord Track page in North-up mode with scale bar"><br>Track (North-up)</td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/compass.png" width="240" alt="PathRecord Compass with heading, speed and altitude"><br>Compass</td>
+<td align="center"><img src="docs/screenshots/satellites.png" width="240" alt="PathRecord Satellites page: 22 of 28 satellites used, 3D fix, signal bars"><br>Satellites</td>
+<td align="center"><img src="docs/screenshots/history.png" width="240" alt="PathRecord History list of walks and rides"><br>History</td>
+</tr>
+</table>
+
+## Features
+
+### GPS tracking
+- Record walking, running and cycling, also with the screen off (background location, GPS watchdog that restarts GPS if it goes silent)
+- Auto-pause, moving time and total time, calorie estimate
+- GPS check per trip: fix count, longest gap and GPS restarts, so you can see if recording was reliable
+- Export tracks as GPX with time and elevation (opens in Google Earth and other GPX apps)
+
+### Cycle computer dashboard
+- Customizable dashboard with 2 to 8 fields per activity
+- Speed, average and max speed (Doppler speed, filtered against GPS spikes), distance, moving time, pace, altitude, grade, ascent and descent
+- Odometer, trip meter, auto-lap and lap button, speed alerts
+- Themes: Auto, Day, Night, Retro LCD with 7-segment digits, and six bike-computer styles with one big number: Retro LCD Pro, Speed Gauge, Sunlight, Color Bands, Color List and Paper; accent colours for Day and Night
+
+### Navigation without a map
+- **Track page**: your track, route and named waypoints, heading triangle, north mark, scale bar, pinch zoom, North-up or Track-up
+- **Satellites page**: satellites used and seen, signal bars, 2D/3D fix
+- TracBack to your start point, Go To any waypoint, follow imported GPX routes
+- Distance, bearing and ETA with arrival time
+- **Waypoint alert**: switch on "Alert when near" for the waypoints you choose, each with its own distance (25–200 m; sound, vibration, voice)
+- **Alerts that say why**: banner and notification with the reason, and a different sound for waypoint, turn, speed and goal
+- **Boat mode**: knots, nautical miles, course over ground (COG), position in degrees and minutes
+- **Man Overboard (MOB) button** in Boat mode: hold 1 second to save the position and see the way back
+- Compass with degree marks and smooth needle
+- Altitude above sea level (EGM96 geoid correction), with manual calibration
+- English voice hints for distance, laps and goals
+
+### Waypoints
+- Mark waypoints, average several GPS readings for better accuracy, project a point by distance and bearing
+- Import and export GPX waypoints and routes
+
+### Stats and goals
+- Daily, weekly, monthly and yearly summaries
+- Daily distance goals, 30-day history and streaks
+- Metric or imperial units
+
+### You stay in control
+- Every new feature can be switched on or off in Settings → Features
+- Backup and restore to one file you keep
+- Phone Back button goes to the previous screen; recording keeps running
+
+## Privacy
+- No ads, no analytics, no account
+- Works offline with GPS only; your trips stay on your phone
+
+## Install
+1. Open [Releases](../../releases/latest) and download the APK.
+2. Allow "Install unknown apps" for your browser or file manager.
+3. For reliable screen-off recording: allow location "All the time", set battery to "No restrictions", and on Samsung remove PathRecord from Sleeping / Deep sleeping apps (on Xiaomi/Redmi, enable Autostart).
+
+From v3.4.1 updates install over the old version, no uninstall needed.
+
+## FAQ
+**Does PathRecord work without internet?** Yes. It uses only GPS.
+
+**Can I use it like a handheld GPS?** Yes for the basics: waypoints, Go To, TracBack, GPX routes, a track page and a satellite page. It does not show maps yet.
+
+**Can I use it on a boat?** Yes, choose Boat as the activity for knots, nautical miles and the MOB button. GPS, waypoints, Go To and TracBack work on water too. A phone is not a certified marine safety device; carry proper safety equipment.
+
+**Why is altitude different from a map?** GPS altitude can be off by tens of metres. Use "Calibrate altitude" at a place with known height.
+
+## Planned
+Anchor drift alarm, return to port, Bangla interface and offline maps. These are plans, not yet in the app.
+
+## About this page
+This repository holds the app downloads, the changelog and the website. The source code is not public.
+
+## Author
+Created by **MD NAYMUL ISLAM (realNaymul)**. Feedback and issues are welcome.
+
+## License
+Copyright (c) 2026 MD NAYMUL ISLAM. All rights reserved.
+
+- Versions after v3.7.2: free to install and use; copying, changing, redistributing or selling needs written permission. See [LICENSE](LICENSE).
+- v3.7.2 and earlier: released under the MIT License and stay under it. See [MIT License](licenses/MIT-v3.7.2-and-earlier.txt).
+- Number font: cut out of Barlow, [SIL Open Font License 1.1](licenses/Barlow-font-OFL.txt).
+
+<!-- Keywords: free GPS tracker Android, offline GPS app, bike computer app, cycle computer, GPX recorder, GPS navigator without internet, TracBack, waypoint app, handheld GPS alternative, GPS for fishermen, Bangladesh -->

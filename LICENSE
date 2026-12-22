@@ -1,0 +1,36 @@
+PathRecord License
+
+Copyright (c) 2026 MD NAYMUL ISLAM. All rights reserved.
+
+1. What this covers
+This license covers every version of the PathRecord app released after
+v3.7.2, and its source code, design, logo and documentation.
+
+2. What you may do
+You may download the app from its official page and install and use it on your
+own devices, free of charge, for private use or in your own work.
+
+3. What needs written permission
+Without prior written permission from the copyright holder you may not:
+- copy, publish or redistribute the app or any part of it;
+- sell, rent or sublicense the app, or offer it as part of a paid product;
+- change the app, or make other works from it;
+- decompile or reverse engineer the app, except where the law allows this
+  regardless of this license.
+
+4. Earlier versions
+PathRecord v3.7.2 and earlier were released under the MIT License. They stay
+under the MIT License. See licenses/MIT-v3.7.2-and-earlier.txt.
+
+5. Third-party parts
+Third-party parts keep their own licenses. The number font is cut out of
+Barlow, under the SIL Open Font License 1.1. See licenses/Barlow-font-OFL.txt.
+
+6. No warranty
+The app is provided "as is", without warranty of any kind, express or implied.
+It is not a certified navigation or safety device. To the extent the law
+allows, the copyright holder is not liable for any claim, damage or loss from
+the use of the app.
+
+To ask for permission, open an issue at
+https://github.com/01312345069/pathrecord/issues
