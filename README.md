@@ -97,7 +97,7 @@ Created by **MD NAYMUL ISLAM (realNaymul)**. Feedback and issues are welcome.
 ## License
 Copyright (c) 2026 MD NAYMUL ISLAM. All rights reserved.
 
-- Versions after v3.7.2: free to install and use; copying, changing, redistributing or selling needs written permission. See [LICENSE](LICENSE).
+- Versions after v3.7.2: free to install, use and share as the original, unchanged APK. Selling or changing the app, or copying its source code, needs written permission. See [LICENSE](LICENSE).
 - v3.7.2 and earlier: released under the MIT License and stay under it. See [MIT License](licenses/MIT-v3.7.2-and-earlier.txt).
 - Number font: cut out of Barlow, [SIL Open Font License 1.1](licenses/Barlow-font-OFL.txt).
 
