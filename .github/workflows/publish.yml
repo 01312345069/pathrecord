@@ -1,0 +1,26 @@
+# Publishes APKs pushed to the "publish" branch as releases.
+# Each version is a folder: incoming/<version>/ with PathRecord-v<version>.apk and notes.md
+name: Publish APK
+on:
+  push:
+    branches: [publish]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -e
+          for v in $(ls incoming | sort -V); do
+            f="incoming/$v/PathRecord-v$v.apk"
+            if gh release view "v$v" >/dev/null 2>&1; then
+              echo "v$v already published, skipped"
+            else
+              gh release create "v$v" "$f" --target main --title "PathRecord v$v" --notes-file "incoming/$v/notes.md" --latest
+            fi
+          done
