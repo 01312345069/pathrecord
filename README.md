@@ -6,7 +6,7 @@ It is made for people who need a simple handheld-GPS-style tool on an ordinary p
 
 [⬇ Download the latest APK](../../releases/latest) · [Website](https://01312345069.github.io/pathrecord/) · [Changelog](CHANGELOG.md)
 
-Requires Android 10 or newer. Current version: **v3.10.1**.
+Requires Android 10 or newer. Current version: **v3.12**.
 
 ## Screenshots
 Real screens from a bike ride with v3.5.1 (Classic LCD theme). Coordinates and dates are removed for privacy.
@@ -28,6 +28,7 @@ Real screens from a bike ride with v3.5.1 (Classic LCD theme). Coordinates and d
 
 ### GPS tracking
 - Record walking, running and cycling, also with the screen off (background location, GPS watchdog that restarts GPS if it goes silent)
+- Goes on by itself after the phone closes the app; warns when the battery is low or the phone storage is full
 - Auto-pause, moving time and total time, calorie estimate
 - GPS check per trip: fix count, longest gap and GPS restarts, so you can see if recording was reliable
 - Export tracks as GPX with time and elevation (opens in Google Earth and other GPX apps)
@@ -36,6 +37,7 @@ Real screens from a bike ride with v3.5.1 (Classic LCD theme). Coordinates and d
 - Customizable dashboard with 2 to 8 fields per activity
 - Speed, average and max speed (Doppler speed, filtered against GPS spikes), distance, moving time, pace, altitude, grade, ascent and descent
 - Odometer, trip meter, auto-lap and lap button, speed alerts
+- Interval timer: hard and easy by turns, with sound and voice
 - Themes: Auto, Day, Night, Classic LCD with 7-segment digits, and six bike-computer styles with one big number: Classic LCD Plus, Speedometer, Sunlight, Color Boxes, Neon and Paper; accent colours for Day and Night
 - **SportLover theme** for cycling: your track and route, the next turn with its distance and large plain numbers on the riding screen
 - Text size Normal, Large or Extra large
@@ -50,6 +52,10 @@ Real screens from a bike ride with v3.5.1 (Classic LCD theme). Coordinates and d
 - **Alerts that say why**: banner and notification with the reason, and a different sound for waypoint, turn, speed and goal
 - **Boat mode**: knots, nautical miles, course over ground (COG), position in degrees and minutes
 - **Man Overboard (MOB) button** in Boat mode: hold 1 second to save the position and see the way back (works once GPS has found your position)
+- **Anchor alarm** in Boat mode: sounds, vibrates and blinks the flash light when the boat leaves its place, also with the screen off. It is only an aid and does not replace a lookout
+- **Back before sunset**: the time back to your harbour in a straight line, the time left to sunset, and a warning when it is time to go
+- Fishing spot and Harbour buttons, touch lock for rain and wet hands
+- **Send my position** by SMS, WhatsApp or another app; you choose the person and press send
 - Compass with degree marks and smooth needle
 - Altitude above sea level (EGM96 geoid correction), with manual calibration
 - English voice hints for distance, laps and goals
@@ -60,7 +66,9 @@ Real screens from a bike ride with v3.5.1 (Classic LCD theme). Coordinates and d
 
 ### Stats and goals
 - Home page with today's distance, your daily goal and the last 7 days
-- Saved trips: map you can move and zoom, and a speed graph by distance or time
+- Saved trips: map you can move and zoom, a speed graph by distance or time, and the time for each kilometer
+- Name and note for each trip
+- Share a picture of a trip; the way near its start and end is hidden
 - Daily, weekly, monthly and yearly summaries
 - Daily distance goals, 30-day history and streaks
 - Metric or imperial units
@@ -73,7 +81,7 @@ Real screens from a bike ride with v3.5.1 (Classic LCD theme). Coordinates and d
 
 ## Privacy
 - No ads, no analytics, no account
-- Recording and navigation work offline with GPS only; your trips stay on your phone
+- Recording and navigation work offline with GPS only; your trips stay on your phone. Only you can send a position or a picture of a trip, with the app you choose
 - The internet is used only to look for a new version of the app on GitHub, at most once a day, and to download it when you tap Update. Nothing about you or your trips is sent. Switch it off in Settings → All other settings → Updates.
 
 ## Install
@@ -93,7 +101,7 @@ From v3.4.1 updates install over the old version, no uninstall needed. From v3.9
 **Why is altitude different from a map?** GPS altitude can be off by tens of metres. Use "Calibrate altitude" at a place with known height.
 
 ## Planned
-Anchor drift alarm, return to port, Bangla interface and offline maps. These are plans, not yet in the app.
+Bangla interface and offline maps. These are plans, not yet in the app.
 
 ## About this page
 This repository holds the app downloads, the changelog and the website. The source code is not public.
