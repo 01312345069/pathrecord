@@ -6,7 +6,7 @@ It is made for people who need a simple handheld-GPS-style tool on an ordinary p
 
 [⬇ Download the latest APK](../../releases/latest) · [Website](https://01312345069.github.io/pathrecord/) · [Changelog](CHANGELOG.md)
 
-Requires Android 10 or newer. Current version: **v3.12**.
+Requires Android 10 or newer. Current version: **v3.13**.
 
 ## Screenshots
 Real screens from a bike ride with v3.5.1 (Classic LCD theme). Coordinates and dates are removed for privacy.
@@ -29,6 +29,7 @@ Real screens from a bike ride with v3.5.1 (Classic LCD theme). Coordinates and d
 ### GPS tracking
 - Record walking, running and cycling, also with the screen off (background location, GPS watchdog that restarts GPS if it goes silent)
 - Goes on by itself after the phone closes the app; warns when the battery is low or the phone storage is full
+- A phone that lies still adds no false distance when GPS is weak, for example indoors
 - Auto-pause, moving time and total time, calorie estimate
 - GPS check per trip: fix count, longest gap and GPS restarts, so you can see if recording was reliable
 - Export tracks as GPX with time and elevation (opens in Google Earth and other GPX apps)
@@ -53,6 +54,7 @@ Real screens from a bike ride with v3.5.1 (Classic LCD theme). Coordinates and d
 - **Boat mode**: knots, nautical miles, course over ground (COG), position in degrees and minutes
 - **Man Overboard (MOB) button** in Boat mode: hold 1 second to save the position and see the way back (works once GPS has found your position)
 - **Anchor alarm** in Boat mode: sounds, vibrates and blinks the flash light when the boat leaves its place, also with the screen off. It is only an aid and does not replace a lookout
+- **Sea boundary alarm** in Boat mode: warns you before you cross the sea boundary of Bangladesh with Myanmar or India, without internet. It is only an aid: PathRecord has worked out the line in the Naf River and south of St Martin's itself, the Coast Guard and the Navy have not checked it, and the rivers of the Sundarbans are not covered
 - **Back before sunset**: the time back to your harbour in a straight line, the time left to sunset, and a warning when it is time to go
 - Fishing spot and Harbour buttons, touch lock for rain and wet hands
 - **Send my position** by SMS, WhatsApp or another app; you choose the person and press send
@@ -66,7 +68,7 @@ Real screens from a bike ride with v3.5.1 (Classic LCD theme). Coordinates and d
 
 ### Stats and goals
 - Home page with today's distance, your daily goal and the last 7 days
-- Saved trips: map you can move and zoom, a speed graph by distance or time, and the time for each kilometer
+- Saved trips: map you can move and zoom, speed and elevation graphs by distance or time, and the time for each kilometer
 - Name and note for each trip
 - Share a picture of a trip; the way near its start and end is hidden
 - Daily, weekly, monthly and yearly summaries

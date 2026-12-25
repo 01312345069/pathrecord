@@ -1,5 +1,13 @@
 # Changelog
 
+## v3.13
+- New in Boat mode: sea boundary alarm. The app shows how far it is to the sea boundary with Myanmar and India, and warns you before you cross it: one sound first, then a loud alarm until you stop it. Naf River: 500 m and 200 m. East of St Martin's: 1 and 0.5 nautical miles. Open sea: 5 and 2 nautical miles. It works without internet, while you record a Boat trip (also with the screen off) or while the anchor alarm is on. The line is also on the Track map. Tap the boundary line on the screen for a map and details. Can be turned off in Settings → Boat and MOB.
+- Important: the boundary alarm is only an aid. At sea the line comes from the court judgments of 2012 and 2014. In the Naf River and on the arc south of St Martin's PathRecord has worked it out itself. The Coast Guard and the Navy have not checked it. The Naf River is narrow: after the loud alarm there may be only about 15 to 30 seconds before the line. The rivers of the Sundarbans are not covered.
+- Fix: a recording indoors, with the phone lying still, no longer adds false distance and speed. The app now asks the motion sensor whether the phone really moves. Can be turned off in Settings → Recording.
+- New: elevation graph under the speed graph of a trip in History, with the climb. Can be turned off in Settings → Map and routes.
+- Alarms: the flash light blinks more slowly, because some phones did not show it, and the screen of the open app blinks too. "Try the alarm" says why when the phone refuses the light.
+- New installs start with the Auto theme again. Your theme stays as it is.
+
 ## v3.12
 - Fix: with weak GPS, for example indoors, a jump of the position could count as speed and give a wrong average and maximum. Such jumps are left out now, and the maximum speed is taken only from good fixes.
 - Fix: when the phone storage is full, the app says at once that the recording is not being saved. The points wait in memory and are saved as soon as there is room again. It also warns before the storage is full.
