@@ -1,12 +1,12 @@
 # PathRecord — Free Offline GPS Tracker, Bike Computer & Navigator for Android
 
-**PathRecord** is a free GPS tracker, cycle computer and GPS navigator for Android. Record walks, runs and bike rides, see live speed, distance and altitude on a large dashboard, mark waypoints, follow GPX routes and find your way back with TracBack. It works fully offline: no ads, no account, no internet needed. Your data stays on your phone.
+**PathRecord** is a free GPS tracker, cycle computer and GPS navigator for Android. Record walks, runs and bike rides, see live speed, distance and altitude on a large dashboard, mark waypoints, follow GPX routes and find your way back with TracBack. It works without internet: no ads, no account. Your data stays on your phone.
 
 It is made for people who need a simple handheld-GPS-style tool on an ordinary phone: walkers, cyclists, hikers, and people on rivers and at sea, such as fishermen in Bangladesh who cannot afford a dedicated GPS device.
 
 [⬇ Download the latest APK](../../releases/latest) · [Website](https://01312345069.github.io/pathrecord/) · [Changelog](CHANGELOG.md)
 
-Requires Android 10 or newer. Current version: **v3.7.2**.
+Requires Android 10 or newer. Current version: **v3.9.3**.
 
 ## Screenshots
 Real screens from a bike ride with v3.5.1 (Retro LCD theme). Coordinates and dates are removed for privacy.
@@ -37,11 +37,14 @@ Real screens from a bike ride with v3.5.1 (Retro LCD theme). Coordinates and dat
 - Speed, average and max speed (Doppler speed, filtered against GPS spikes), distance, moving time, pace, altitude, grade, ascent and descent
 - Odometer, trip meter, auto-lap and lap button, speed alerts
 - Themes: Auto, Day, Night, Retro LCD with 7-segment digits, and six bike-computer styles with one big number: Retro LCD Pro, Speed Gauge, Sunlight, Color Bands, Color List and Paper; accent colours for Day and Night
+- **SportLover theme** for cycling: your track and route, the next turn with its distance and large plain numbers on the riding screen
+- Text size Normal, Large or Extra large
 
 ### Navigation without a map
-- **Track page**: your track, route and named waypoints, heading triangle, north mark, scale bar, pinch zoom, North-up or Track-up
+- **Track page**: your track, route and named waypoints, heading triangle, north mark, scale bar, pinch zoom, North-up or Track-up; move it with a finger, "Full track" shows all of it
 - **Satellites page**: satellites used and seen, signal bars, 2D/3D fix
 - TracBack to your start point, Go To any waypoint, follow imported GPX routes
+- **Route guidance**, also with the screen off while recording: next turn, off-route alert and arrival, with sound, vibration and voice
 - Distance, bearing and ETA with arrival time
 - **Waypoint alert**: switch on "Alert when near" for the waypoints you choose, each with its own distance (25–200 m; sound, vibration, voice)
 - **Alerts that say why**: banner and notification with the reason, and a different sound for waypoint, turn, speed and goal
@@ -56,6 +59,8 @@ Real screens from a bike ride with v3.5.1 (Retro LCD theme). Coordinates and dat
 - Import and export GPX waypoints and routes
 
 ### Stats and goals
+- Home page with today's distance, your daily goal and the last 7 days
+- Saved trips: map you can move and zoom, and a speed graph by distance or time
 - Daily, weekly, monthly and yearly summaries
 - Daily distance goals, 30-day history and streaks
 - Metric or imperial units
@@ -67,17 +72,18 @@ Real screens from a bike ride with v3.5.1 (Retro LCD theme). Coordinates and dat
 
 ## Privacy
 - No ads, no analytics, no account
-- Works offline with GPS only; your trips stay on your phone
+- Recording and navigation work offline with GPS only; your trips stay on your phone
+- The internet is used only to look for a new version of the app on GitHub, at most once a day, and to download it when you tap Update. Nothing about you or your trips is sent. Switch it off in Settings → Updates.
 
 ## Install
 1. Open [Releases](../../releases/latest) and download the APK.
 2. Allow "Install unknown apps" for your browser or file manager.
 3. For reliable screen-off recording: allow location "All the time", set battery to "No restrictions", and on Samsung remove PathRecord from Sleeping / Deep sleeping apps (on Xiaomi/Redmi, enable Autostart).
 
-From v3.4.1 updates install over the old version, no uninstall needed.
+From v3.4.1 updates install over the old version, no uninstall needed. From v3.9.3 the app tells you once when a new version is out (an urgent safety fix once a week until it is installed); tap Update, or do it later in Settings → Updates.
 
 ## FAQ
-**Does PathRecord work without internet?** Yes. It uses only GPS.
+**Does PathRecord work without internet?** Yes. Recording and navigation use only GPS. The internet is needed only to find and download updates.
 
 **Can I use it like a handheld GPS?** Yes for the basics: waypoints, Go To, TracBack, GPX routes, a track page and a satellite page. It does not show maps yet.
 
