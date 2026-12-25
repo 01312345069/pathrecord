@@ -6,14 +6,14 @@ It is made for people who need a simple handheld-GPS-style tool on an ordinary p
 
 [⬇ Download the latest APK](../../releases/latest) · [Website](https://01312345069.github.io/pathrecord/) · [Changelog](CHANGELOG.md)
 
-Requires Android 10 or newer. Current version: **v3.9.3**.
+Requires Android 10 or newer. Current version: **v3.10.1**.
 
 ## Screenshots
-Real screens from a bike ride with v3.5.1 (Retro LCD theme). Coordinates and dates are removed for privacy.
+Real screens from a bike ride with v3.5.1 (Classic LCD theme). Coordinates and dates are removed for privacy.
 
 <table>
 <tr>
-<td align="center"><img src="docs/screenshots/record.png" width="240" alt="PathRecord Record screen: speed, distance, moving time and average speed in Retro LCD theme"><br>Record</td>
+<td align="center"><img src="docs/screenshots/record.png" width="240" alt="PathRecord Record screen: speed, distance, moving time and average speed in Classic LCD theme"><br>Record</td>
 <td align="center"><img src="docs/screenshots/track.png" width="240" alt="PathRecord Track page in Track-up mode with track line and waypoints"><br>Track (Track-up)</td>
 <td align="center"><img src="docs/screenshots/track-north-up.png" width="240" alt="PathRecord Track page in North-up mode with scale bar"><br>Track (North-up)</td>
 </tr>
@@ -36,7 +36,7 @@ Real screens from a bike ride with v3.5.1 (Retro LCD theme). Coordinates and dat
 - Customizable dashboard with 2 to 8 fields per activity
 - Speed, average and max speed (Doppler speed, filtered against GPS spikes), distance, moving time, pace, altitude, grade, ascent and descent
 - Odometer, trip meter, auto-lap and lap button, speed alerts
-- Themes: Auto, Day, Night, Retro LCD with 7-segment digits, and six bike-computer styles with one big number: Retro LCD Pro, Speed Gauge, Sunlight, Color Bands, Color List and Paper; accent colours for Day and Night
+- Themes: Auto, Day, Night, Classic LCD with 7-segment digits, and six bike-computer styles with one big number: Classic LCD Plus, Speedometer, Sunlight, Color Boxes, Neon and Paper; accent colours for Day and Night
 - **SportLover theme** for cycling: your track and route, the next turn with its distance and large plain numbers on the riding screen
 - Text size Normal, Large or Extra large
 
@@ -49,7 +49,7 @@ Real screens from a bike ride with v3.5.1 (Retro LCD theme). Coordinates and dat
 - **Waypoint alert**: switch on "Alert when near" for the waypoints you choose, each with its own distance (25–200 m; sound, vibration, voice)
 - **Alerts that say why**: banner and notification with the reason, and a different sound for waypoint, turn, speed and goal
 - **Boat mode**: knots, nautical miles, course over ground (COG), position in degrees and minutes
-- **Man Overboard (MOB) button** in Boat mode: hold 1 second to save the position and see the way back
+- **Man Overboard (MOB) button** in Boat mode: hold 1 second to save the position and see the way back (works once GPS has found your position)
 - Compass with degree marks and smooth needle
 - Altitude above sea level (EGM96 geoid correction), with manual calibration
 - English voice hints for distance, laps and goals
@@ -66,21 +66,22 @@ Real screens from a bike ride with v3.5.1 (Retro LCD theme). Coordinates and dat
 - Metric or imperial units
 
 ### You stay in control
-- Every new feature can be switched on or off in Settings → Features
+- Settings with search: the ones used most are on the first page, themes are chosen from pictures
+- Extra features can be switched on or off in Settings
 - Backup and restore to one file you keep
 - Phone Back button goes to the previous screen; recording keeps running
 
 ## Privacy
 - No ads, no analytics, no account
 - Recording and navigation work offline with GPS only; your trips stay on your phone
-- The internet is used only to look for a new version of the app on GitHub, at most once a day, and to download it when you tap Update. Nothing about you or your trips is sent. Switch it off in Settings → Updates.
+- The internet is used only to look for a new version of the app on GitHub, at most once a day, and to download it when you tap Update. Nothing about you or your trips is sent. Switch it off in Settings → All other settings → Updates.
 
 ## Install
 1. Open [Releases](../../releases/latest) and download the APK.
 2. Allow "Install unknown apps" for your browser or file manager.
 3. For reliable screen-off recording: allow location "All the time", set battery to "No restrictions", and on Samsung remove PathRecord from Sleeping / Deep sleeping apps (on Xiaomi/Redmi, enable Autostart).
 
-From v3.4.1 updates install over the old version, no uninstall needed. From v3.9.3 the app tells you once when a new version is out (an urgent safety fix once a week until it is installed); tap Update, or do it later in Settings → Updates.
+From v3.4.1 updates install over the old version, no uninstall needed. From v3.9.3 the app tells you once when a new version is out (an urgent safety fix once a week until it is installed); tap Update, or do it later in Settings.
 
 ## FAQ
 **Does PathRecord work without internet?** Yes. Recording and navigation use only GPS. The internet is needed only to find and download updates.
