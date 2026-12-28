@@ -1,5 +1,17 @@
 # Changelog
 
+## v3.21
+- A new, clearer app icon: a place on land and sea. It can be told apart at a small size too. Nothing else is changed.
+
+## v3.20
+Recording, GPS, MOB, the alarms and your saved trips are not changed. All of it works without internet, and each can be turned off in Settings.
+- Best times: a wrong time, for example from a ride on a van, can be taken out with ✕. The next best one takes its place. The trip and all totals stay. Open the trip to count it again.
+- New: strong or weak tides by the moon. In Boat mode on the first page, and for the next seven days behind a tap on the moon. It does not tell the time of high water and knows nothing of wind or storm.
+- Search in History by distance, from and to, for example 20 – 30 km. "20-30 km" can also be written in the search field, also in Bangla.
+- New goals: distance in a year, and moving time, days with a trip and number of trips in a week.
+- Tyre pressure advice for a broken or a wet road, with a little less air.
+- New: save all trips as GPX files, together in one ZIP file, for other apps. In Settings → Backup and history.
+
 ## v3.19
 Only faults are fixed in this version, found in a check of the whole app.
 - Backup and Restore: they no longer need more memory than a small phone gives, so many long trips can be saved too. The screen no longer freezes meanwhile, and a wrong or half file is refused with a clear message, with nothing changed.
