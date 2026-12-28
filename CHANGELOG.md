@@ -1,5 +1,16 @@
 # Changelog
 
+## v3.23
+- New theme "Gangchil", made for fishermen. Settings → Change theme → Gangchil. It is for Boat mode only and changes nothing in the other themes.
+- Its pages are in Bangla; English can be chosen in the Gangchil settings. The rest of the app stays in English.
+- At sea: a round dial with your boat in the middle, and the harbour, your fishing spots and a near sea boundary where they really are. Below it four big buttons and MOB. Tap a fish to go there.
+- Home: one big arrow, the distance, and two bars that show whether you are home before sunset.
+- Strong call to go home: loud, over the whole page, and again every 10 minutes, or every 5 when it gets too late, until the boat is on its way. It needs a running recording and the harbour saved. It ends at sunset.
+- Boat broken: what to do first, your position to read out, the Coast Guard, and your place by SMS. While recording, the phone rings when the mobile network is back.
+- Lock shows only the arrow. After sunset the pages are dark and the screen is dim.
+- For testing, off at first: a warning when the phone lies askew.
+- The arrow is right only when the top of the phone points to the front of the boat. All this is an aid. It does not replace a life jacket, a radio or a lookout. It was tested on a computer, not yet at sea.
+
 ## v3.22
 Four small faults seen on phone screenshots are fixed. Recording, MOB and the distances of the sea boundary alarm are not changed.
 - Track page: when you choose a place to go to, the map shows it and you together by itself, also after you had zoomed far out before. Your own zoom stays until you choose the next place. A route is never shown smaller than needed to see all of it.

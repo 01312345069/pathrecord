@@ -6,7 +6,7 @@ It is made for people who need a simple handheld-GPS-style tool on an ordinary p
 
 [⬇ Download the latest APK](../../releases/latest) · [Website](https://01312345069.github.io/pathrecord/) · [Changelog](CHANGELOG.md)
 
-Requires Android 10 or newer. Current version: **v3.22**.
+Requires Android 10 or newer. Current version: **v3.23**.
 
 ## Screenshots
 Real screens from a bike ride with v3.5.1 (Classic LCD theme). Coordinates and dates are removed for privacy.
@@ -42,6 +42,7 @@ Real screens from a bike ride with v3.5.1 (Classic LCD theme). Coordinates and d
 - Interval timer: hard and easy by turns, with sound and voice
 - Themes: Auto, Day, Night, Classic LCD with 7-segment digits, and six bike-computer styles with one big number: Classic LCD Plus, Speedometer, Sunlight, Color Boxes, Neon and Paper; accent colours for Day and Night
 - **SportLover theme** for cycling: your track and route, the next turn with its distance and large plain numbers on the riding screen
+- **Gangchil theme** for fishermen, in Boat mode: Bangla or English pages with a dial that shows the harbour, fishing spots and the sea boundary around the boat, one big arrow home, and a loud call to go home before dark. An aid only, not yet tested at sea
 - Text size Normal, Large or Extra large
 
 ### Navigation without a map
