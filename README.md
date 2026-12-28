@@ -6,7 +6,7 @@ It is made for people who need a simple handheld-GPS-style tool on an ordinary p
 
 [⬇ Download the latest APK](../../releases/latest) · [Website](https://01312345069.github.io/pathrecord/) · [Changelog](CHANGELOG.md)
 
-Requires Android 10 or newer. Current version: **v3.13**.
+Requires Android 10 or newer. Current version: **v3.19**.
 
 ## Screenshots
 Real screens from a bike ride with v3.5.1 (Classic LCD theme). Coordinates and dates are removed for privacy.
@@ -38,6 +38,7 @@ Real screens from a bike ride with v3.5.1 (Classic LCD theme). Coordinates and d
 - Customizable dashboard with 2 to 8 fields per activity
 - Speed, average and max speed (Doppler speed, filtered against GPS spikes), distance, moving time, pace, altitude, grade, ascent and descent
 - Odometer, trip meter, auto-lap and lap button, speed alerts
+- Laps saved with the trip; a lap counts by itself when you come back to the start
 - Interval timer: hard and easy by turns, with sound and voice
 - Themes: Auto, Day, Night, Classic LCD with 7-segment digits, and six bike-computer styles with one big number: Classic LCD Plus, Speedometer, Sunlight, Color Boxes, Neon and Paper; accent colours for Day and Night
 - **SportLover theme** for cycling: your track and route, the next turn with its distance and large plain numbers on the riding screen
@@ -46,7 +47,7 @@ Real screens from a bike ride with v3.5.1 (Classic LCD theme). Coordinates and d
 ### Navigation without a map
 - **Track page**: your track, route and named waypoints, heading triangle, north mark, scale bar, pinch zoom, North-up or Track-up; move it with a finger, "Full track" shows all of it
 - **Satellites page**: satellites used and seen, signal bars, 2D/3D fix
-- TracBack to your start point, Go To any waypoint, follow imported GPX routes
+- Retrace (TracBack) to your start point, Go To any waypoint, follow imported GPX routes
 - **Route guidance**, also with the screen off while recording: next turn, off-route alert and arrival, with sound, vibration and voice
 - Distance, bearing and ETA with arrival time
 - **Waypoint alert**: switch on "Alert when near" for the waypoints you choose, each with its own distance (25–200 m; sound, vibration, voice)
@@ -55,6 +56,7 @@ Real screens from a bike ride with v3.5.1 (Classic LCD theme). Coordinates and d
 - **Man Overboard (MOB) button** in Boat mode: hold 1 second to save the position and see the way back (works once GPS has found your position)
 - **Anchor alarm** in Boat mode: sounds, vibrates and blinks the flash light when the boat leaves its place, also with the screen off. It is only an aid and does not replace a lookout
 - **Sea boundary alarm** in Boat mode: warns you before you cross the sea boundary of Bangladesh with Myanmar or India, without internet. It is only an aid: PathRecord has worked out the line in the Naf River and south of St Martin's itself, the Coast Guard and the Navy have not checked it, and the rivers of the Sundarbans are not covered
+- The sea boundary watch can start by itself (you turn it on once), speaks Bangla and fills the screen; "Check before leaving" shows whether the phone is ready, and Practice lets you try it on land
 - **Back before sunset**: the time back to your harbour in a straight line, the time left to sunset, and a warning when it is time to go
 - Fishing spot and Harbour buttons, touch lock for rain and wet hands
 - **Send my position** by SMS, WhatsApp or another app; you choose the person and press send
@@ -72,7 +74,11 @@ Real screens from a bike ride with v3.5.1 (Classic LCD theme). Coordinates and d
 - Name and note for each trip
 - Share a picture of a trip; the way near its start and end is hidden
 - Daily, weekly, monthly and yearly summaries
-- Daily distance goals, 30-day history and streaks
+- Best times: your fastest 1, 5, 10 and 40 km
+- Graph of the last 12 months, calendar of your trips, search in History
+- Daily distance goals, 30-day history and streaks; weekly and monthly goals
+- Sunrise, sunset, moonrise and moonset, worked out offline
+- Tyre pressure advice for your bike
 - Metric or imperial units
 
 ### You stay in control
@@ -83,7 +89,8 @@ Real screens from a bike ride with v3.5.1 (Classic LCD theme). Coordinates and d
 
 ## Privacy
 - No ads, no analytics, no account
-- Recording and navigation work offline with GPS only; your trips stay on your phone. Only you can send a position or a picture of a trip, with the app you choose
+- Recording and navigation work offline with GPS only; your trips stay on your phone. Only you can send a position, a picture of a trip or a problem report, with the app you choose
+- Android does not copy your trips to Google Drive, so save a backup file yourself before you change phones
 - The internet is used only to look for a new version of the app on GitHub, at most once a day, and to download it when you tap Update. Nothing about you or your trips is sent. Switch it off in Settings → All other settings → Updates.
 
 ## Install
