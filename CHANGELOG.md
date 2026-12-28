@@ -1,5 +1,12 @@
 # Changelog
 
+## v3.22
+Four small faults seen on phone screenshots are fixed. Recording, MOB and the distances of the sea boundary alarm are not changed.
+- Track page: when you choose a place to go to, the map shows it and you together by itself, also after you had zoomed far out before. Your own zoom stays until you choose the next place. A route is never shown smaller than needed to see all of it.
+- Practice of the sea boundary alarm: the warnings, the notification and the banner are in Bangla too. If you walk off before the watch has started by itself, the page says so and no longer tells you to wait.
+- Boat mode, first page: the graph of the last 7 days is no longer cut off by the buttons on small phones. Where there is no room at all for the bars, the total is shown.
+- Track page zoomed far out: names no longer lie on top of each other. Many places on one spot are shown as a number, for example "16 places". Zoom in for the names.
+
 ## v3.21
 - A new, clearer app icon: a place on land and sea. It can be told apart at a small size too. Nothing else is changed.
 
