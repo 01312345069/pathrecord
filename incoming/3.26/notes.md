@@ -1,0 +1,2 @@
+- New app icon: a white record button on blue, with a river that spreads into a delta, like the rivers of Bangladesh. The islands are drawn like alpana drops. Nothing else in the app is changed.
+- Phones with Android 13 or later can show the new icon in the colours of the phone (themed icons).
