@@ -1,5 +1,9 @@
 # Changelog
 
+## v3.26
+- New app icon: a white record button on blue, with a river that spreads into a delta, like the rivers of Bangladesh. The islands are drawn like alpana drops. Nothing else in the app is changed.
+- Phones with Android 13 or later can show the new icon in the colours of the phone (themed icons).
+
 ## v3.25
 Only faults are corrected here, nothing new is added. Your saved trips are not changed.
 - Weak GPS, for example indoors with the phone in the hand: far less false distance is counted. A little can still be counted when GPS is very weak.
