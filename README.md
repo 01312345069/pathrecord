@@ -6,7 +6,7 @@ It is made for people who need a simple handheld-GPS-style tool on an ordinary p
 
 [⬇ Download the latest APK](../../releases/latest) · [Website](https://01312345069.github.io/pathrecord/) · [Changelog](CHANGELOG.md)
 
-Requires Android 10 or newer. Current version: **v3.23**.
+Requires Android 10 or newer. Current version: **v3.25**.
 
 ## Screenshots
 Real screens from a bike ride with v3.5.1 (Classic LCD theme). Coordinates and dates are removed for privacy.
@@ -28,7 +28,7 @@ Real screens from a bike ride with v3.5.1 (Classic LCD theme). Coordinates and d
 
 ### GPS tracking
 - Record walking, running and cycling, also with the screen off (background location, GPS watchdog that restarts GPS if it goes silent)
-- Goes on by itself after the phone closes the app; warns when the battery is low or the phone storage is full
+- Goes on by itself after the phone closes the app, restarts or updates it; warns when the battery is low or the phone storage is full
 - A phone that lies still adds no false distance when GPS is weak, for example indoors
 - Auto-pause, moving time and total time, calorie estimate
 - GPS check per trip: fix count, longest gap and GPS restarts, so you can see if recording was reliable
