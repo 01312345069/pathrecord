@@ -1,5 +1,6 @@
 # Publishes APKs pushed to the "publish" branch as releases.
 # Each version is a folder: incoming/<version>/ with PathRecord-v<version>.apk and notes.md
+# A file named "test" beside them makes it a test version (pre-release, never "latest"). Take that file away to publish it for everyone.
 name: Publish APK
 on:
   push:
@@ -19,7 +20,13 @@ jobs:
           for v in $(ls incoming | sort -V); do
             f="incoming/$v/PathRecord-v$v.apk"
             if gh release view "v$v" >/dev/null 2>&1; then
-              echo "v$v already published, skipped"
+              if [ ! -e "incoming/$v/test" ] && [ "$(gh release view "v$v" --json isPrerelease --jq .isPrerelease)" = true ]; then
+                gh release edit "v$v" --prerelease=false --latest --notes-file "incoming/$v/notes.md"
+              else
+                echo "v$v already published, skipped"
+              fi
+            elif [ -e "incoming/$v/test" ]; then
+              gh release create "v$v" "$f" --target main --title "PathRecord v$v (test version)" --notes-file "incoming/$v/test" --prerelease --latest=false
             else
               gh release create "v$v" "$f" --target main --title "PathRecord v$v" --notes-file "incoming/$v/notes.md" --latest
             fi
