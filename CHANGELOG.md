@@ -1,5 +1,14 @@
 # Changelog
 
+## v3.39
+The phone's permissions are asked one step at a time, so that nobody has to look for them in the settings.
+- New users see the steps after choosing an activity: location, location all the time, battery and notifications. Xiaomi, Redmi, Vivo, OnePlus, Realme and some other phones have a switch of their own, which gets a step too.
+- START looks every time whether all of them are still given, and shows only what is missing. When nothing is missing, nothing is shown. In Boat mode the steps also come when Boat is chosen.
+- When a step can't be done on a phone, "Start anyway" starts all the same. Only location is always needed.
+- MOB, the anchor alarm, the sea boundary watch and a recording that goes on after a stop are never held up by it.
+- Switch: Settings, Recording, START checks the permissions. All steps at any time: Settings, GPS and battery, Check the permissions.
+- Conning: the START REC button is smaller.
+
 ## v3.38
 One fault is corrected here, nothing new is added.
 - Average speed was far too high when you moved very slowly, for example 33.7 km/h while a broken bicycle was pushed: the way was counted, but its time was not. Now both count. Standing still is left out as before. The average of a ride with very slow parts can become a little lower, and that is the right one.
