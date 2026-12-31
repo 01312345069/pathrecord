@@ -6,7 +6,7 @@ It is made for people who need a simple handheld-GPS-style tool on an ordinary p
 
 [⬇ Download the latest APK](../../releases/latest) · [Website](https://01312345069.github.io/pathrecord/) · [Changelog](CHANGELOG.md)
 
-Requires Android 10 or newer. Current version: **v3.29**.
+Requires Android 10 or newer. Current version: **v3.34**.
 
 ## Screenshots
 Real screens from a bike ride with v3.5.1 (Classic LCD theme). Coordinates and dates are removed for privacy.
